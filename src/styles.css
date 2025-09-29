@@ -1,0 +1,48 @@
+.square {
+  background: #fffafc; /* 少し柔らかい白 */
+  border: 2px solid #f0a5c0; /* ピンク寄りのボーダー */
+  float: left;
+  font-size: 20px; /* 文字が大きすぎないよう調整 */
+  font-weight: bold;
+  line-height: 60px; /* ボックスの高さとそろえる */
+  height: 60px; /* ボタンを大きめに */
+  width: 60px; 
+  margin-right: -2px;
+  margin-top: -2px;
+  padding: 0;
+  text-align: center;
+  border-radius: 10px; /* 角を丸めて柔らかい印象 */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.square:hover {
+  background: #ffe6f0; /* ホバー時に少しピンクに */
+  transform: scale(1.05); /* 少し大きくなるアニメーション */
+}
+
+.board-row:after {
+  clear: both;
+  content: '';
+  display: table;
+}
+
+.status {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #d46a92; /* 可愛いピンク系 */
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.game-info {
+  margin-left: 20px;
+  font-size: 16px;
+  color: #444;
+}
